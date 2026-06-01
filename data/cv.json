@@ -1,0 +1,95 @@
+{
+  "name": "Naomie Cabon",
+  "title": "Digital Marketing & Paid Media Specialist",
+  "email": "naomiecabon@icloud.com",
+  "phone": "+33 6 52 17 67 64",
+  "location": "Saint Cloud, France (Open to Remote / Indonesia)",
+  "website": "https://www.linkedin.com/in/naomie-cabon",
+  "summary": "Spécialiste en marketing digital et acquisition, diplômée d’un Master en International Consumer Marketing, avec une expertise en paid media, performance et analyse de données. Expérience acquise en agence média et chez des annonceurs internationaux (Pathé France, Havas Market, Garmin), sur la gestion et l’optimisation de campagnes d’acquisition payantes. Projet professionnel en Indonésie mûri sur plusieurs années, grâce à une présence régulière sur place et une réelle affinité avec le pays.",
+  "skills": {
+    "paid_media_sea": ["Google Ads", "Meta Ads", "TikTok Ads", "Snapchat Ads", "Pinterest Ads", "SEA", "Optimisation de campagnes", "Reporting", "Analyse de performance"],
+    "digital_marketing": ["Community Management", "Gestion des réseaux sociaux", "Création de contenu", "Blogging", "Gestion de partenariats", "Stratégie éditoriale", "Jeux concours"],
+    "tools": ["Canva", "Photoshop", "Pack Office", "Eblaster", "Whatagraph", "Meta Ads Manager", "Google Ads Editor"],
+    "languages": ["Français (Natif)", "Anglais (C1 / Fluent)"]
+  },
+  "experience": [
+    {
+      "role": "Chargée marketing digital Acquisition & Analytics",
+      "company": "Pathé France",
+      "location": "Paris, France",
+      "period": "Septembre 2025 - Août 2026 (Alternance)",
+      "highlights": [
+        "Gestion opérationnelle et suivi de campagnes d’acquisition payantes.",
+        "Mise en place des ciblages, paramétrage des campagnes et suivi des performances média.",
+        "Analyse des résultats de campagnes et formulation de recommandations d’optimisation.",
+        "Participation active au tracking des campagnes médias et briefs créatifs.",
+        "Coordination transverse avec les équipes communication et les distributeurs de films.",
+        "Création de reportings et dashboards automatisés via Whatagraph."
+      ]
+    },
+    {
+      "role": "Consultante SEA & Performance",
+      "company": "Havas Market",
+      "location": "Paris, France",
+      "period": "Septembre 2024 - Septembre 2025 (Alternance)",
+      "highlights": [
+        "Gestion et optimisation de campagnes SEA orientées performance pour des comptes d'envergure : Crédit Agricole, Kia, Primevère.",
+        "Paramétrage stratégique des campagnes : choix des mots-clés, structures des comptes, rédaction d'annonces et extensions.",
+        "Analyse rigoureuse des données de performance et élaboration de reportings clients.",
+        "Conseil en stratégie digitale d'acquisition et recommandations opérationnelles."
+      ]
+    },
+    {
+      "role": "Assistante marketing digital (CDD)",
+      "company": "Garmin France",
+      "location": "Nanterre, France",
+      "period": "Mai 2024 - Juillet 2024",
+      "highlights": [
+        "Community management actif pour les réseaux sociaux Garmin France et Garmin Marine France.",
+        "Rédaction d'articles et gestion éditoriale du blog d'entreprise.",
+        "Administration et gestion du logiciel de marketing direct Eblaster pour l'équipe marketing.",
+        "Traductions marketing de l'anglais vers le français."
+      ]
+    },
+    {
+      "role": "Assistante marketing digital (Stage)",
+      "company": "Garmin France",
+      "location": "Nanterre, France",
+      "period": "Juillet 2023 - Décembre 2023",
+      "highlights": [
+        "Community management pour les marques Garmin France et Garmin Marine France.",
+        "Conception et mise en place des calendriers éditoriaux.",
+        "Création de jeux concours pour dynamiser et fidéliser l'audience.",
+        "Gestion de contenu et rédaction d'articles de blog."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master International Consumer Marketing",
+      "school": "ESCE International Business School",
+      "period": "Septembre 2024 - Août 2026",
+      "highlights": [
+        "Enseignements majeurs : Marketing digital, stratégie d'acquisition, communication marketing, gestion de marque, relationship marketing, analyse de données, comportement du consommateur."
+      ]
+    },
+    {
+      "degree": "International Business School Track Sciences Politiques",
+      "school": "ESCE International Business School",
+      "period": "2021 - 2024",
+      "highlights": [
+        "Enseignements majeurs : Marketing, marketing digital, finance, économie, commerce international, sciences politiques."
+      ]
+    },
+    {
+      "degree": "Semestre académique Erasmus (100% Anglais)",
+      "school": "Laurea University of Applied Sciences",
+      "location": "Hyvinkää, Finlande",
+      "period": "Janvier 2023 - Mai 2023",
+      "highlights": [
+        "Semestre académique dans un environnement international axé sur des projets et des problématiques marketing et digitales."
+      ]
+    }
+  ],
+  "interests": ["Paid Media & Analytics", "Indonésie (Projet professionnel, voyages réguliers)", "Création de contenu visuel", "Blogging & Stratégie éditoriale"]
+}
